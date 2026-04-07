@@ -1,0 +1,252 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background-color: #FCFBF9;
+  color: #333;
+  line-height: 1.6;
+}
+/* --- HEADER --- */
+.main-header {
+  padding: 15px 0;
+  background-color: white;
+  border-bottom: 1px solid #eee;
+}
+
+.main-header .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  text-decoration: none;
+  color: #333;
+}
+
+.logo span {
+  color: #f9a826;
+}
+
+.main-nav a {
+  margin-left: 15px;
+  text-decoration: none;
+  color: #666;
+  font-weight: 600;
+}
+
+.main-nav a:hover {
+  color: #f9a826;
+}
+
+.btn {
+  background-color: #f9a826;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.btn:hover {
+  background-color: #f97316;
+}
+/* --- 2. Reusable "Utility" Classes --- */
+.container {
+  max-width: 1100px;
+  margin: 20px auto;
+  padding: 0 20px;
+}
+
+.btn {
+  display: inline-block;
+  background-color: #F9A826;
+  color: #fff;
+  padding: 10px 20px;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #F97316;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 35px;
+  font-weight: 700;
+  margin-top: 60px;
+  margin-bottom: 40px;
+}
+
+/* --- 3. Header (Navbar) Styling --- */
+.main-header {
+  padding: 20px 0;
+  border-bottom: 1px solid #EFEBE4;
+}
+
+.main-header .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+.logo {
+  font-size: 28px;
+  font-weight: 700;
+  color: #333;
+  text-decoration: none;
+}
+
+.logo span {
+  color: #F9A826;
+}
+
+.main-nav a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: #666;
+  font-weight: 600;
+}
+
+.main-nav a:hover,
+.main-nav a.active {
+  color: #F9A826;
+}
+
+.header-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+/* --- 4. Footer Styling --- */
+.main-footer {
+  padding: 30px 0;
+  margin-top: 60px;
+  border-top: 1px solid #EFEBE4;
+  color: #666;
+  font-size: 14px;
+}
+
+.main-footer .container {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+.footer-links a {
+  margin-left: 15px;
+  color: #666;
+  text-decoration: none;
+}
+
+.footer-links a:hover {
+  text-decoration: underline;
+}
+
+/* --- 5. Shared Form Styling --- */
+.form-section {
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 40px;
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #333;
+}
+
+.form-group input[type="text"],
+.form-group input[type="email"],
+.form-group input[type="password"],
+.form-group input[type="tel"],
+.form-group input[type="number"],
+.form-group textarea,
+.form-group select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #EFEBE4;
+  background-color: #FFFBF5;
+  border-radius: 8px;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-size: 16px;
+}
+
+.form-group textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+/* --- 6. Shared Listing Card Styling --- */
+.listings-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+.listing-card {
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+  width: 340px;
+  overflow: hidden;
+  transition: transform 0.3s ease;
+}
+
+.listing-card:hover {
+  transform: translateY(-5px);
+}
+
+.listing-card img,
+.listing-card .card-image-placeholder {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  background-color: #eee;
+}
+
+.listing-card-content {
+  padding: 25px;
+}
+
+.listing-card h4 {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.listing-card p {
+  font-size: 15px;
+  color: #666;
+  margin-bottom: 20px;
+  min-height: 60px;
+}
+
+.listing-card .btn {
+  width: 100%;
+  text-align: center;
+}

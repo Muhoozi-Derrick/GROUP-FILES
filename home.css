@@ -1,0 +1,406 @@
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #fadbcc;
+}
+/* hero section */
+/* ==========================================================================
+   RESET & BASE STYLES
+   ========================================================================== */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* ==========================================================================
+   HERO CONTAINER & BACKGROUND
+   ========================================================================== */
+.hero {
+  position: relative;
+  /* min-height: 100vh; */
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background-image: url(./images/housebg.jpg);
+  background-size: cover;
+  background-position: center;
+  backdrop-filter: blur(2px) brightness(80%);
+  color: #ffffff;
+  margin-bottom: 20px;
+}
+
+.hero__background {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+}
+
+.hero__bg-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hero__overlay {
+  position: absolute;
+  inset: 0;
+  /* Dark gradient to ensure bright white text stands out */
+  background: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0.4),
+    rgba(0, 0, 0, 0.85)
+  );
+}
+
+/* ==========================================================================
+   NAVIGATION BAR
+   ========================================================================== */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 2rem 3rem;
+  width: 100%;
+  position: -webkit-sticky; /* For Safari */
+  position: sticky;
+  top: 0;                /* Sticks to the top */
+  z-index: 0;         /* Ensures it stays above hero content */
+  width: 100%;
+  backdrop-filter: blur(10px);
+}
+
+.navbar__logo {
+  font-size: 1.25rem;
+  font-weight: 700;
+  font-style: italic;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.navbar__logo-icon {
+  color: #ff385c; /* Brand Accent */
+}
+
+.navbar__links {
+  display: flex;
+  gap: 2.5rem;
+}
+
+.navbar__link {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #a1a1aa;
+  transition: color 0.3s ease;
+}
+
+.navbar__link:hover {
+  color: #ffffff;
+}
+
+/* ==========================================================================
+   HERO CONTENT AREA (Middle Section)
+   ========================================================================== */
+.hero__content {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  align-items: flex-end;
+  padding: 0 3rem 5rem 3rem;
+  flex-grow: 1;
+}
+
+.hero__text-area {
+  grid-column: span 7;
+}
+
+.hero__title {
+  font-size: 4.5rem;
+  font-weight: 700;
+  line-height: 1.1;
+  margin-bottom: 2rem;
+  letter-spacing: -0.03em;
+}
+
+.hero__description {
+  color: #a1a1aa;
+  font-size: 1.125rem;
+  max-width: 450px;
+  line-height: 1.6;
+  margin-bottom: 2.5rem;
+  backdrop-filter: blur(4px) brightness(40%);
+  padding: 10px;
+  border-radius: 5px;
+  color: #ff9900;
+}
+
+.hero__card-area {
+  grid-column: span 5;
+  display: flex;
+  justify-content: flex-end;
+}
+
+/* ==========================================================================
+   BUTTONS (Re-usable Block)
+   ========================================================================== */
+.btn {
+  font-family: inherit;
+  font-weight: 700;
+  font-size: 0.875rem;
+  border: none;
+  cursor: pointer;
+  border-radius: 100px;
+  transition: all 0.3s ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.btn--primary {
+  background-color: #ff385c;
+  color: #ffffff;
+  padding: 0.75rem 2rem;
+}
+
+.row-2 {
+  background-image: url(./images/intro5.jpg);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 400px;
+  width: 100%;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: rgb(252, 250, 249);
+  font-size: 30px;
+  font-weight: bold;
+  box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
+  border-radius: 7px;
+  padding-top: 100px;
+}
+.row-2 button,
+.row-2 a {
+  background-color: #ff9900;
+  border: none;
+  padding: 10px 20px;
+  text-align: center;
+  text-decoration: none;
+  font-size: 16px;
+  margin-top: 20px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.row-3 {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 14px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.card {
+  background-color: #ffffff;
+  border-radius: 7px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  margin: 10px;
+  width: 300px;
+  text-align: center;
+  height: max-content;
+}
+.card img {
+  width: 100%;
+  height: 250px;
+  border-top-left-radius: 7px;
+  border-top-right-radius: 7px;
+}
+.card h4,
+.card p {
+  margin: 10px 0;
+  padding: 10px;
+}
+.card button {
+  background-color: #ff9900;
+  border: none;
+  padding: 10px 20px;
+  text-align: center;
+  text-decoration: none;
+  font-size: 16px;
+  margin: 10px 0 20px 0;
+  cursor: pointer;
+  border-radius: 5px;
+}
+.card a {
+  text-decoration: none;
+}
+.row-4 {
+  margin: 40px 0;
+  padding: 40px 20px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: center;
+}
+
+.row-4 h3 {
+  font-size: 2.5rem;
+  margin-bottom: 30px;
+  color: #1a1a1a;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  grid-column: 1 / -1;
+  text-align: center;
+}
+
+.row-4 .title {
+  background-image: url(./images/why6.jpg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  border-radius: 12px;
+  height: 400px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+  animation: fadeInUp 0.8s ease-out, scaleIn 0.8s ease-out;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.row-4 .title:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.25);
+}
+.row-4 .reason {
+  color: #0c0101;
+  padding: 40px;
+  text-align: left;
+  border-radius: 12px;
+  line-height: 1.8;
+}
+
+.row-4 .reason p {
+  font-size: 1rem;
+  margin-bottom: 15px;
+  color: #666666;
+}
+.reviews {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 24px;
+  margin: 40px 0;
+  padding: 20px;
+}
+
+.review-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  background: #ffffff;
+  padding: 28px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  max-width: 320px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  transition: all 0.3s ease;
+  text-align: center;
+  border-top: 4px solid #ff385c;
+  height: fit-content;
+}
+
+.review-card:hover {
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.12);
+  transform: translateY(-4px);
+}
+.reviewcont {
+  margin: 0;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: #666666;
+  font-style: italic;
+}
+
+.customer-name {
+  margin: 8px 0 0 0;
+  font-size: 1rem;
+  color: #1a1a1a;
+  font-weight: 600;
+}
+.get-started {
+  border: none;
+  padding: 10px 20px;
+  text-align: center;
+  text-decoration: none;
+  font-size: 16px;
+  margin-top: 20px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+/*  */
+.get-started button {
+  background-color: #ff9900;
+  border: none;
+  padding: 10px 20px;
+  text-align: center;
+  font-size: 16px;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+.get-started a {
+  text-decoration: none;
+}
+.last-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  margin-top: 10px;
+  background-color: #fff7f0;
+  padding: 20px;
+  box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.2);
+}
+.sections {
+  margin: 0 15px;
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+  justify-content: flex-end;
+  justify-content: space-evenly;
+}
+.how {
+  padding: 20px 20px;
+  text-align: center;
+  font-size: 20px;
+  background-color:  #fadbcc;
+  color: #fce9e9;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  margin: auto 0;
+}
+.how h3 {
+  font-size: 28px;
+  margin-bottom: 20px;
+  color: rgb(37, 13, 13);
+  font-weight: bolder;
+  text-transform: uppercase;
+  text-align: center;
+}
+.step {
+  backdrop-filter: blur(6px);
+  background-color: #5847476c;
+  color: black;
+  border-radius: 7px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.9);
+  margin: 10px;
+  height: 250px;
+  width: 250px;
+  padding: 20px;
+}
+.step:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}

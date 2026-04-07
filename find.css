@@ -1,0 +1,280 @@
+/* Base Styles */
+body {
+  background-color: #fffaf5;
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  color: #333;
+}
+
+.search_container, .cards-container {
+  max-width: 1200px;
+  margin: 0 auto; /* Center content */
+  padding: 0 20px;
+}
+
+/* --- 1. Header Styles --- */
+.row-1 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 20px;
+  padding: 20px 40px;
+  /* background-color: rgb(240, 244, 242); */
+  box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+}
+
+.row-1 a {
+  text-decoration: none;
+}
+
+.button button {
+  padding: 10px;
+  border: none;
+  border-radius: 10px;
+  background-color: #ff8e4d;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: #ff8e4d;
+}
+
+.nav-links a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: #333;
+  font-size: 14px;
+}
+
+.auth-buttons .log-in {
+  background: none;
+  border: none;
+  color: #333;
+  padding: 8px 15px;
+  cursor: pointer;
+  font-weight: 500;
+  font-size: 14px;
+}
+
+.auth-buttons .sign-up {
+  background-color: #ff8e4d;
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 4px;
+  margin-left: 10px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+/* --- 2. Search Bar Styles --- */
+.locate {
+  display: flex;
+  gap: 15px;
+  padding: 20px;
+  background-color: #ffffff;
+  border-radius: 8px;
+  margin: 30px 0;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+.location {
+  flex-grow: 1;
+}
+
+.location label, .select-group label {
+  display: block;
+  font-weight: 500;
+  margin-bottom: 5px;
+  color: #888;
+  font-size: 14px;
+}
+
+.location input, .select-group select {
+  width: 100%;
+  padding: 8px 15px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  box-sizing: border-box;
+  font-size: 15px;
+  height: 40px;
+}
+
+.filter_button {
+  align-self: flex-end;
+  padding: 10px 25px;
+  border: none;
+  border-radius: 6px;
+  background-color: #ff8e4d;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 16px;
+  height: 40px;
+  transition: background-color 0.2s;
+  white-space: nowrap;
+}
+
+.filter_button:hover {
+  background-color: #e57d45;
+}
+
+/* --- 3. Card Gallery Styles --- */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  padding-bottom: 40px;
+}
+
+.card {
+  background-color: #ffffff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  transition: transform 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+}
+
+.card-image-wrapper {
+  position: relative;
+  width: 100%;
+  height: 180px;
+  overflow: hidden;
+}
+
+.card-image-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.price-tag {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  background-color: #ff8e4d;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 4px;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.card-details {
+  padding: 15px;
+}
+
+.card-details h3 {
+  font-size: 18px;
+  font-weight: 600;
+  margin: 0 0 5px 0;
+}
+
+.location-text {
+  font-size: 14px;
+  color: #888;
+  margin-bottom: 10px;
+}
+
+.rating {
+  display: flex;
+  align-items: center;
+}
+
+/* Styling for the Unicode Star character */
+.rating .star {
+  font-size: 16px;
+  color: #ffd700;
+  margin-right: 2px;
+  align-items: center;
+}
+
+.rating .review-count {
+  font-size: 14px;
+  color: #888;
+  margin-left: 5px;
+}
+
+/* --- 5. Footer Styles --- */
+.main-footer {
+  background-color: #ffffff;
+  padding: 40px 20px 20px;
+  border-top: 1px solid #eee;
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-around;
+  max-width: 1200px;
+  margin: 0 auto;
+  flex-wrap: wrap;
+}
+
+.footer-section {
+  width: 200px;
+  margin-bottom: 20px;
+}
+
+.footer-logo {
+  font-size: 20px;
+  font-weight: bold;
+  color: #ff8e4d;
+  margin-top: 0;
+  margin-bottom: 10px;
+}
+
+.footer-section h4 {
+  font-size: 16px;
+  font-weight: 600;
+  margin-top: 0;
+  margin-bottom: 15px;
+}
+
+.footer-section p {
+  font-size: 14px;
+  color: #777;
+  line-height: 1.5;
+}
+
+.footer-section ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-section li a {
+  text-decoration: none;
+  color: #777;
+  font-size: 14px;
+  display: block;
+  margin-bottom: 8px;
+}
+
+.social-icons a {
+  color: #888;
+  font-size: 18px;
+  margin-right: 15px;
+  transition: color 0.2s;
+  text-decoration: none;
+}
+
+.social-icons a:hover {
+  color: #ff8e4d;
+}
+
+.copyright {
+  width: 100%;
+  text-align: center;
+  padding-top: 20px;
+  margin-top: 20px;
+  border-top: 1px solid #eee;
+  font-size: 12px;
+  color: #aaa;
+}

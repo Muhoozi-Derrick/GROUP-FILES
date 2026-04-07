@@ -1,0 +1,128 @@
+/* --- RESET --- */
+ * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+} 
+
+body {
+  font-family: Arial, sans-serif;
+  object-fit: cover;
+  color: #333;
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+
+/* --- HERO SECTION --- */
+.list-hero {
+  text-align: center;
+  padding: 30px 0;
+}
+
+.list-hero h2 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.list-hero p {
+  color: #666;
+}
+
+/* --- FORM SECTION --- */
+.form-section {
+  background-color: white;
+  padding: 20px;
+  margin: 30px auto;
+  border-radius: 8px;
+  border: 1px solid #eee;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 6px;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+textarea {
+  resize: vertical;
+}
+
+/* --- AMENITIES --- */
+.amenities {
+  display: flex;
+  flex-wrap: wrap; /* keeps items neat if there are many */
+  gap: 10px 20px; /* space between rows and columns */
+  align-items: center; /* aligns items vertically */
+}
+
+.amenities label {
+  display: flex;
+  align-items: center; /* aligns checkbox and text in the same line */
+  gap: 6px; /* small space between checkbox and text */
+  font-size: 14px;
+  cursor: pointer;
+}
+
+/* --- UPLOAD BOX --- */
+.upload-box {
+  border: 2px dashed #ddd;
+  border-radius: 6px;
+  padding: 25px;
+  text-align: center;
+  color: #666;
+  background-color: #fffaf5;
+}
+
+/* --- SUBMIT BUTTON --- */
+.submit-btn {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  background-color: #f9a826;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.submit-btn:hover {
+  background-color: #f97316;
+}
+
+/* --- FOOTER --- */
+.main-footer {
+  padding: 20px 0;
+  border-top: 1px solid #eee;
+  text-align: center;
+  color: #666;
+  font-size: 14px;
+}
+
+.footer-links a {
+  margin: 0 8px;
+  color: #666;
+  text-decoration: none;
+}
+
+.footer-links a:hover {
+  text-decoration: underline;
+}
