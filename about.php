@@ -78,23 +78,23 @@
 
           <div class="team-grid">
             <div class="team-member">
-              <img src="" alt="Kabugo Enoch" />
+              <img src="" alt="Birigwa Martin" />
               <h4>Birigwa Martin</h4>
               <span>CEO & Co-founder</span>
             </div>
             <div class="team-member">
-              <img src="" alt="Muhoozi Derrick" />
+              <img src="" alt="Miti Celina" />
               <h4>Miti Celina</h4>
               <span>Head of Marketing</span>
             </div>
             <div class="team-member">
-              <img src="" alt="Miti Celina" />
+              <img src="" alt="Muhoozi Derrick" />
               <h4>Muhoozi Derrick</h4>
               <span>Lead Developer</span>
             </div>
             <div class="team-member">
-              <img src="" alt="Kabuye Alex" />
-              <h4>Yeblae Abel</h4>
+              <img src="" alt="Yebale Abel" />
+              <h4>Yebale Abel</h4>
               <span>Lead Developer</span>
             </div>
             <div class="team-member">
